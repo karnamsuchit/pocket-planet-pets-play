@@ -16,6 +16,24 @@ This is an early preview for friends. Matching pets with neighbours is not in it
 
 ## Releases
 
+### 0.1.1 (2026-12-08)
+
+A small fix update.
+
+What changed:
+
+- The button on a pet card now reads "Coming soon" and is switched off, instead of a "Find a home" button that did nothing.
+- When your shop is full, the message now says that finding homes is coming soon.
+- On a laptop with a touch screen, you can now drag and scroll with the mouse anywhere to look around and zoom. The controls help in the pause menu says so.
+
+Known issues:
+
+- You cannot find homes for pets yet.
+- There are no sound effects yet, only music.
+- The mouse fix for touch-screen laptops has not been tried on a physical one.
+- This update has not been tried on a phone. Ash 心 tried the earlier preview on a phone and found it smooth; the phone and browser were not noted, and the frame rate was not measured.
+- No person has listened to the music as it plays in this version.
+
 ### 0.1.0, early preview (2026-12-08)
 
 What you can do:
