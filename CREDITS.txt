@@ -1,0 +1,71 @@
+# Credits
+
+A game by Ash 心
+
+## Software
+
+Each package below is used under the MIT license. The license text is given once, followed by the copyright line of each package.
+
+```
+The MIT License (MIT)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+| Package | Version | Copyright line |
+|---|---|---|
+| three.js | 0.187.0 | Copyright © 2010-2026 three.js authors (from the package's LICENSE) |
+| nipplejs (touch joystick) | 1.0.4 | Copyright (c) 2025 Yoann Moinet (the npm package ships no LICENSE file; taken from the LICENSE in the upstream GitHub repository, yoannmoinet/nipplejs) |
+| howler.js (audio) | 2.2.4 | Copyright (c) 2013-2020 James Simpson and GoldFire Studios, Inc. (from the package's LICENSE.md) |
+| meshoptimizer decoder (model decompression, bundled with three.js) | the copy in three.js 0.187.0 | Copyright (C) 2016-2026, by Arseny Kapoulkine (arseny.kapoulkine@gmail.com) (from the header of three/examples/jsm/libs/meshopt_decoder.module.js, which says "This file is part of meshoptimizer library and is distributed under the terms of MIT License.") |
+
+## Models and sound
+
+Every model and sound is listed here with its license and source (from `data/credits/art.json` and `data/credits/audio.json`).
+
+### Art: Quaternius (CC0)
+
+| Asset | Title and author | License | Source |
+|---|---|---|---|
+| `assets/models/dog_shiba.glb` | Shiba Inu (Quaternius Ultimate Animated Animal Pack) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; the pack page says "License: CC0" and "© Quaternius") | https://poly.pizza/m/y4wdQpg767, checked 2026-11-29 |
+| `assets/models/player_keeper.glb` | Character Animated (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/DgOCW9ZCRJ, checked 2026-11-30 |
+| `assets/models/tree_round.glb` | Tree (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/9nvGuZlbpE, checked 2026-11-30 |
+| `assets/models/tree_round2.glb` | Tree (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/i4QMw4L64D, checked 2026-11-30 |
+| `assets/models/tree_acacia.glb` | Tree (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/2paAm1ja4w, checked 2026-11-30 |
+| `assets/models/bush.glb` | Bush (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/92EytlU1El, checked 2026-11-30 |
+| `assets/models/flowers_sky.glb` | Flowers (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/dOO6kMDd8L, checked 2026-11-30 |
+| `assets/models/flowers_rose.glb` | Flowers (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/dOO6kMDd8L, checked 2026-11-30 |
+| `assets/models/rock_flat.glb` | Rock (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/Z6M4GNkgWt, checked 2026-11-30 |
+| `assets/models/rocks_pair.glb` | Rocks (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/OQvi8PIZ40, checked 2026-11-30 |
+| `assets/models/mushroom.glb` | Mushroom (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/db1tjMhmiA, checked 2026-11-30 |
+| `assets/models/shop.glb` | Fantasy House (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/BH2XHWUNmF, checked 2026-11-30 |
+| `assets/models/house_gus.glb` | House (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/oJJIRwv6Bo, checked 2026-11-30 |
+| `assets/models/house_rosa.glb` | House (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/oJJIRwv6Bo, checked 2026-11-30 |
+| `assets/models/house_mortimer.glb` | House (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/oJJIRwv6Bo, checked 2026-11-30 |
+| `assets/models/house_npc5.glb` | House (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/oJJIRwv6Bo, checked 2026-11-30 |
+| `assets/models/stall.glb` | Market Stand (Poly Pizza) by Quaternius, re-tinted to the game palette | CC0 1.0 ("Public Domain (CC0)" on the source page; page data `"Licence":"CC0 1.0"`) | https://poly.pizza/m/DGIM5HGISb, checked 2026-11-30 |
+
+### Music: original
+
+| Asset | Title and author | License | Source |
+|---|---|---|---|
+| `audio/music_piano_strings.mp3` | Piano and strings, an original piece by Ash 心 | Original work of this game. Instrument samples: VSCO 2 Community Edition by Versilian Studios (CC0 1.0). Upright piano sampled by Simon Dalzell of Ivy Audio. The sample library (VS Chamber Orchestra: Community Edition) is "CC0 1.0 Universal" (the repository's LICENSE file); its README says "Recorded by Sam Gossner & Simon Dalzell; Sample Cutting by Elan Hickler/Soundemote", and the piano's `Keys/Upright Piano/Info.txt` says "Upright Piano sampled by Simon Dalzell of Ivy Audio, Winter 2015-16." and "Credit to both original author and Versilian Studios is encouraged." | https://github.com/sgossner/VSCO-2-CE, checked 2026-12-08 |
+| `audio/music_lullaby.mp3` | Lullaby, an original piece by Ash 心 | Original work of this game. Instrument samples: VSCO 2 Community Edition by Versilian Studios (CC0 1.0). Upright piano sampled by Simon Dalzell of Ivy Audio. The sample library (VS Chamber Orchestra: Community Edition) is "CC0 1.0 Universal" (the repository's LICENSE file); its README says "Recorded by Sam Gossner & Simon Dalzell; Sample Cutting by Elan Hickler/Soundemote", and the piano's `Keys/Upright Piano/Info.txt` says "Upright Piano sampled by Simon Dalzell of Ivy Audio, Winter 2015-16." and "Credit to both original author and Versilian Studios is encouraged." | https://github.com/sgossner/VSCO-2-CE, checked 2026-12-08 |
+| `audio/music_harp_flute.mp3` | Harp and flute, an original piece by Ash 心 | Original work of this game. Instrument samples: VSCO 2 Community Edition by Versilian Studios (CC0 1.0). The sample library (VS Chamber Orchestra: Community Edition) is "CC0 1.0 Universal" (the repository's LICENSE file); its README says "Recorded by Sam Gossner & Simon Dalzell; Sample Cutting by Elan Hickler/Soundemote" | https://github.com/sgossner/VSCO-2-CE, checked 2026-12-08 |
+| `audio/music_day.mp3` | Day loop, an original piece by Ash 心, composed in code with Tone.js (MIT) | Original work of this game | none (rendered by `npm run render:music` from `scripts/audio/score.ts`) |
