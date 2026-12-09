@@ -16,6 +16,22 @@ This is an early preview for friends. Matching pets with neighbours is not in it
 
 ## Releases
 
+### 0.1.2 (2026-12-09)
+
+A small accessibility update.
+
+What changed:
+
+- The treat pouch counter is now read out by screen readers, so players who use one can hear how many treats they have.
+
+Known issues:
+
+- You cannot find homes for pets yet.
+- There are no sound effects yet, only music.
+- The mouse fix for touch-screen laptops has not been tried on a physical one.
+- This update has not been tried on a phone or with a real screen reader. Ash 心 tried the earlier preview on a phone and found it smooth; the phone and browser were not noted, and the frame rate was not measured.
+- No person has listened to the music as it plays in this version.
+
 ### 0.1.1 (2026-12-08)
 
 A small fix update.
