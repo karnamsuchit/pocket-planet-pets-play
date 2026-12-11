@@ -1,20 +1,42 @@
 # Pocket Planet Pets
 
-A cozy 3D browser game on a tiny round planet. Befriend stray dogs and bring them home to your shop.
+A cozy 3D browser game on a tiny round planet. Befriend stray dogs, bring them to your shop and find them a home with a neighbour.
 
 A game by Ash 心
 
 **Play:** https://karnamsuchit.github.io/pocket-planet-pets-play/
 
-This is an early preview for friends. Matching pets with neighbours is not in it yet.
+This is a game for friends. Finding homes for pets is in it now; see the notes below for what is still missing.
 
 ## How to play
 
 - **Touch screen:** drag on the left half to walk, drag on the right half to look around, pinch to zoom.
 - **Keyboard and mouse:** walk with W, A, S, D or the arrow keys, drag to look around, scroll to zoom, press E or Space to act.
-- Search sparkling bushes and flowers for treats. Approach a dog gently and offer a treat. Once it trusts you, lead it to your shop.
+- Search sparkling bushes and flowers for treats. Approach a dog gently and offer a treat. Once it trusts you, lead it to your shop. Open the shop, press "Find a home" on its card and pick a neighbour. Spend your coins on upgrades.
 
 ## Releases
+
+### 1.0.0 (2026-12-11)
+
+The big one: pets can now find homes. This is a major update.
+
+What you can do now:
+
+- Talk to your neighbours: Gus, Rosa, Old Mortimer and Dot each live in their own house and have something they are looking for. Walk up to a house to talk.
+- Find a home: bring a pet to your shop, open its card, press "Find a home", pick a neighbour and see how good a match it is before you confirm. A perfect match earns 50 coins, a good one 30, and your neighbour grows fonder of you.
+- Read stories: each neighbour has three short stories that unlock as they get to like you.
+- Spend your coins: the new Upgrades tab has six things to buy. Some unlock after a few matches.
+- Meet Pip, a friendly rival seller who starts pitching to your neighbours after your first match. A chip on screen counts down each pitch, and a house icon shows who Pip is talking to. Match first and you win a bonus.
+- A fresh look: the title screen, the HUD, the shop and the save notice were redesigned to be clearer and bigger.
+- The message when your shop is full is back to "Your shop is full. Match a pet first!".
+
+Known issues:
+
+- Only dogs exist so far, so some wants (a tiny, cozy or elegant pet) cannot be met yet. Cats and mice are not in the game yet.
+- There are no sound effects yet, only music. Fireworks and rain events run in the background, but have no pictures or sound yet.
+- While the shop is open, the coin counter behind it can show the old amount until you close the result card.
+- This version has been played start to finish in a desktop browser, but not yet on a physical phone. WebKit (Safari) has not been run for this version.
+- No person has listened to the music as it plays in this version.
 
 ### 0.1.2 (2026-12-09)
 
