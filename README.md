@@ -1,5 +1,9 @@
 # Pocket Planet Pets
 
+## ✨ Something big is brewing on the tiny planet… a big update is in progress! 🐾
+
+![A walk around the tiny planet](teaser.gif)
+
 A cozy 3D browser game on a tiny round planet. Befriend stray dogs, bring them to your shop and find them a home with a neighbour.
 
 A game by Ash 心
