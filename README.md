@@ -1,6 +1,15 @@
 # Pocket Planet Pets
 
-## 🐾 New tails are coming to the tiny planet, and the neighbours have more to say! A big update is in progress.
+## 🐾 Psst… a big update is in progress!
+
+- 🐱 Some very small paws have been spotted…
+- 🏡 The neighbours have more to say. Much more.
+- 🕵️ Keep an eye on that rival.
+- 🌙 The sun won’t stay put for long.
+- 🎆 Look up now and then.
+- 🔊 Turn your sound on.
+- 😳 Someone has *feelings* about everything you do.
+- 📖 Every story needs an ending…
 
 ![A walk around the tiny planet](teaser.gif)
 
