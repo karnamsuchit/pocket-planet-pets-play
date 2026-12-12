@@ -1,6 +1,6 @@
 # Pocket Planet Pets
 
-## 🐾 New tails are coming to the tiny planet! A big update is in progress: more strays to win over, more homes to fill.
+## 🐾 New tails are coming to the tiny planet, and the neighbours have more to say! A big update is in progress.
 
 ![A walk around the tiny planet](teaser.gif)
 
