@@ -5,10 +5,7 @@
 - 🐱 Some very small paws have been spotted…
 - 🏡 The neighbours have more to say. Much more.
 - 🕵️ Keep an eye on that rival.
-- 🌙 The sun won’t stay put for long.
 - 🎆 Look up now and then.
-- 🔊 Turn your sound on.
-- 😳 Someone has *feelings* about everything you do.
 - 📖 Every story needs an ending…
 
 ![A walk around the tiny planet](teaser.gif)
@@ -28,6 +25,26 @@ This is a game for friends. Finding homes for pets is in it now; see the notes b
 - Search sparkling bushes and flowers for treats. Approach a dog gently and offer a treat. Once it trusts you, lead it to your shop. Open the shop, press "Find a home" on its card and pick a neighbour. Spend your coins on upgrades.
 
 ## Releases
+
+### 1.1.0 (2026-12-13)
+
+Night falls, and the neighbours show up properly.
+
+What changed:
+
+- Day and night: two minutes of each, with a darkening sky, lit windows and lamps, and new music for both.
+- Gus, Rosa, Old Mortimer, Dot and Pip are now animated characters who turn to look at you.
+- The keeper has feelings: reaction stickers pop up at funny moments, and after your first match the game asks what you think.
+- A "What's new" card greets returning players. You can reopen it from the pause menu.
+- Smoother movement on high refresh rate screens.
+- Fixes: no more placeholder boxes, stray dogs stay visible while you befriend them, the treat pop-up no longer covers your coins.
+
+Known issues:
+
+- Only dogs exist so far. Cats and mice are not in the game yet.
+- There are no sound effects yet, only music. Fireworks and rain have no pictures or sound yet.
+- Reloading the page starts the day again, because the time of day is not saved.
+- This version has not been tried on a physical phone, and WebKit (Safari) has not been run for it.
 
 ### 1.0.0 (2026-12-11)
 
