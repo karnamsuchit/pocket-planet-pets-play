@@ -1,28 +1,59 @@
-# Pocket Planet Pets
+<div align="center">
 
-## 🐾 Psst… a big update is in progress!
+# 🪐 Pocket Planet Pets
+
+**A very small planet. Some very good dogs. One extremely competitive rival.**
+
+### [▶ Play it in your browser](https://karnamsuchit.github.io/pocket-planet-pets-play/)
+
+Free, nothing to install. A game by Ash 心
+
+![A walk around the tiny planet](teaser.gif)
+
+</div>
+
+There are strays on this little planet with nowhere to go. Coax them over with treats, walk them home to your shop, and find each one a neighbour who will love them. Try to do it before Pip does.
+
+## 🐶 How a day goes
+
+1. **Search** the sparkling bushes and flowers for treats.
+2. **Tiptoe** up to a stray and offer one. Run at it and it runs away.
+3. **Lead** your new friend home to the shop.
+4. **Match** it with a neighbour. A perfect match earns 50 coins, a good one 30.
+5. **Spend** them on upgrades, and keep an eye on the rival.
+
+| ☀️ Two minutes of day | 🌙 Two minutes of night |
+| --- | --- |
+| ![The shop by day](media/day.png) | ![Old Mortimer by lamplight](media/night.png) |
+
+## 🏡 Meet the neighbours
+
+![The keeper, Gus, Rosa, Old Mortimer, Dot and Pip](media/neighbours.png)
+
+<sub>Left to right: you, Gus, Rosa, Old Mortimer, Dot and Pip.</sub>
+
+- **Gus** bakes, and laughs at his own jokes before they are finished.
+- **Rosa** has a flower in her hair and a love letter ready for anything, lamp posts included.
+- **Old Mortimer** tells ghost stories. Visit him after dark, if you dare.
+- **Dot** delivers the mail and knows *everything*.
+- **Pip** also sells pets, and thinks this is a competition. (It is.)
+
+## 🎮 Controls
+
+| | Walk | Look around | Zoom | Act |
+| --- | --- | --- | --- | --- |
+| **Keyboard and mouse** | W A S D or arrows | drag | scroll | E or Space |
+| **Touch screen** | drag the left half | drag the right half | pinch | tap the button |
+
+Your game saves in the browser. The pause menu can copy a save code to keep or restore it.
+
+## 👀 Still to come
 
 - 🐱 Some very small paws have been spotted…
 - 🏡 The neighbours have more to say. Much more.
 - 🕵️ Keep an eye on that rival.
 - 🎆 Look up now and then.
 - 📖 Every story needs an ending…
-
-![A walk around the tiny planet](teaser.gif)
-
-A cozy 3D browser game on a tiny round planet. Befriend stray dogs, bring them to your shop and find them a home with a neighbour.
-
-A game by Ash 心
-
-**Play:** https://karnamsuchit.github.io/pocket-planet-pets-play/
-
-This is a game for friends. Finding homes for pets is in it now; see the notes below for what is still missing.
-
-## How to play
-
-- **Touch screen:** drag on the left half to walk, drag on the right half to look around, pinch to zoom.
-- **Keyboard and mouse:** walk with W, A, S, D or the arrow keys, drag to look around, scroll to zoom, press E or Space to act.
-- Search sparkling bushes and flowers for treats. Approach a dog gently and offer a treat. Once it trusts you, lead it to your shop. Open the shop, press "Find a home" on its card and pick a neighbour. Spend your coins on upgrades.
 
 ## Releases
 
@@ -67,6 +98,9 @@ Known issues:
 - While the shop is open, the coin counter behind it can show the old amount until you close the result card.
 - This version has been played start to finish in a desktop browser, but not yet on a physical phone. WebKit (Safari) has not been run for this version.
 - No person has listened to the music as it plays in this version.
+
+<details>
+<summary>Older releases (0.1.0 to 0.1.2)</summary>
 
 ### 0.1.2 (2026-12-09)
 
@@ -120,5 +154,7 @@ Known issues:
 - Ash 心 tried the game on a phone and found it smooth. The phone and browser were not noted, and the frame rate was not measured.
 - No person has listened to the music as it plays in this version.
 - On a laptop with a touch screen, dragging or scrolling with the mouse over the left half of the screen does not move the camera.
+
+</details>
 
 Credits and licences: [CREDITS.txt](CREDITS.txt)
