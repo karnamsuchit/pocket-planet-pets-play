@@ -38,6 +38,8 @@ There are strays on this little planet with nowhere to go. Coax them over with t
 - **Dot** delivers the mail and knows *everything*.
 - **Pip** also sells pets, and thinks this is a competition. (It is.)
 
+**Lost?** Follow the name arrows at the edge of the screen. Press Esc or P to pause and replay "How to play".
+
 ## 🎮 Controls
 
 | | Walk | Look around | Zoom | Act |
@@ -56,6 +58,27 @@ Your game saves in the browser. The pause menu can copy a save code to keep or r
 - 📖 Every story needs an ending…
 
 ## Releases
+
+### 1.2.0 (2026-12-13)
+
+You can find the neighbours now.
+
+What changed:
+
+- Your keeper explains how to play when the game starts. Replay it from the pause menu with "How to play".
+- Name arrows at the edge of the screen lead you to Gus, Rosa, Old Mortimer, Dot, the shop and, later, Pip.
+- Matching no longer gets stuck: every neighbour now wants a pet you can actually find.
+- New strays keep arriving after you find homes for the first ones.
+- Dogs you have matched live at their new homes. Go and visit.
+- Trees and houses turn see-through when they block your view.
+- Fixes: E closes conversations properly, Esc and P open the pause menu, stickers no longer cover buttons, the rating pop-up has "Not now", and the screen updates after "Start over".
+
+Known issues:
+
+- Only dogs exist so far. Cats and mice are not in the game yet.
+- There are no sound effects yet, only music. Rain and fireworks still have no pictures or sound.
+- Reloading the page starts the day again, because the time of day is not saved.
+- This version has not been tried on a physical phone or in Safari by a person.
 
 ### 1.1.0 (2026-12-13)
 
