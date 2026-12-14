@@ -12,7 +12,7 @@ Free, nothing to install. A game by Ash 心
 
 </div>
 
-A tiny round planet, a shop with an empty pen, and a handful of strays who have nowhere to be. Win them over with treats, walk them home, then play matchmaker: every neighbour is looking for exactly the right pet, and each one has opinions about what that means.
+A tiny round planet, a shop with an empty pen, and a handful of strays who have nowhere to be. Win them over with treats, walk them home, then play matchmaker. Gus, Rosa, Old Mortimer and Dot each live in their own house, each is looking for exactly the right pet, and each has opinions about what that means.
 
 Meanwhile Pip, across the way, is selling pets too. Pip would very much like to sell more of them than you. Day and night each last two minutes, so there is always time for one more rescue.
 
