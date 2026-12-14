@@ -58,7 +58,6 @@ The planet is not finished. Word on the street:
 - 🐱 Four-legged newcomers are on the way, and not all of them bark.
 - 🔊 The planet is about to get a lot noisier. Listen closely.
 - 🌧️ The sky has plans: weather, and something that goes bang.
-- 🏡 The neighbours have been practising new stories.
 - 🕵️ Pip has been seen counting coins. Keep an eye on that rival.
 - 📖 Every story needs an ending…
 
