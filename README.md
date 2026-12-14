@@ -12,7 +12,9 @@ Free, nothing to install. A game by Ash 心
 
 </div>
 
-There are strays on this little planet with nowhere to go. Coax them over with treats, walk them home to your shop, and find each one a neighbour who will love them. Try to do it before Pip does.
+A tiny round planet, a shop with an empty pen, and a handful of strays who have nowhere to be. Win them over with treats, walk them home, then play matchmaker: every neighbour is looking for exactly the right pet, and each one has opinions about what that means.
+
+Meanwhile Pip, across the way, is selling pets too. Pip would very much like to sell more of them than you. Day and night each last two minutes, so there is always time for one more rescue.
 
 ## 🐶 How a day goes
 
@@ -51,10 +53,13 @@ Your game saves in the browser. The pause menu can copy a save code to keep or r
 
 ## 👀 Still to come
 
-- 🐱 Some very small paws have been spotted…
-- 🏡 The neighbours have more to say. Much more.
-- 🕵️ Keep an eye on that rival.
-- 🎆 Look up now and then.
+The planet is not finished. Word on the street:
+
+- 🐱 Four-legged newcomers are on the way, and not all of them bark.
+- 🔊 The planet is about to get a lot noisier. Listen closely.
+- 🌧️ The sky has plans: weather, and something that goes bang.
+- 🏡 The neighbours have been practising new stories.
+- 🕵️ Pip has been seen counting coins. Keep an eye on that rival.
 - 📖 Every story needs an ending…
 
 ## Releases
