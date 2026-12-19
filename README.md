@@ -61,6 +61,28 @@ The planet keeps growing. Word on the street:
 
 ## Releases
 
+### 1.3.0 (2026-12-19)
+
+The planet finally has an ending, and it has sound.
+
+What changed:
+
+- There is an ending now: when every neighbour is as fond of you as they can be, a short scene plays. You can keep playing afterwards.
+- Fireworks and rain now show up. A banner tells you when one is coming ("Fireworks!", "Here comes the rain"), and it stays out of the way of the buttons.
+- Sound effects and ambience: treats, chimes, coins, matches, the shop bell, Pip's pitch, fireworks with a whistle and a boom, thunder, birds by day, crickets by night, and rain. The sound slider in the pause menu works. Sound starts after your first tap.
+- The Glowing Sign and the Night Lantern now appear at the shop when you buy them. The lantern lights up at dusk.
+- A friendlier start: you begin facing open grass, your first stray is easier to afford, strays are easier to spot, and "Offer treat" tells you why it is greyed out. The rating pop-up now waits until your third match.
+- On phones, the tips use touch wording and no longer sit on top of the joystick.
+- Fix: a sleepy dog can no longer also be energetic.
+
+Known issues:
+
+- Only dogs exist so far. Cats and mice are not in the game yet.
+- Pip still has no voice, and some menu clicks are silent.
+- The sounds are new and are still being tuned. The firework whistle in particular may not sound like a firework yet.
+- Reloading the page starts the day again, because the time of day is not saved.
+- This version is being play-tested on phones now. It has not been through a full pass in Safari by a person.
+
 ### 1.2.0 (2026-12-13)
 
 You can find the neighbours now.
