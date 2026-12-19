@@ -53,13 +53,11 @@ Your game saves in the browser. The pause menu can copy a save code to keep or r
 
 ## 👀 Still to come
 
-The planet is not finished. Word on the street:
+The planet keeps growing. Word on the street:
 
-- 🐱 Four-legged newcomers are on the way, and not all of them bark.
-- 🔊 The planet is about to get a lot noisier. Listen closely.
-- 🌧️ The sky has plans: weather, and something that goes bang.
-- 🕵️ Pip has been seen counting coins. Keep an eye on that rival.
-- 📖 Every story needs an ending…
+- 🐱 A few more animals have been spotted around the planet. Cats and mice are on their way, and not all of them bark.
+- 🔊 Tweaking the sounds: the planet is louder now, and the mix is still being tuned.
+- 💬 Pip may finally find his voice.
 
 ## Releases
 
